@@ -1,0 +1,11 @@
+# Build / capture pipeline artifacts (not needed at runtime)
+chunks/
+node_modules/
+.venv/
+.playwright-mcp/
+package-lock.json
+
+# OS / editor
+.DS_Store
+*.swp
+Thumbs.db

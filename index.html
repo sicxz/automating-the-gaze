@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>Automating the Gaze — AI X Visual Culture</title>
+  <meta name="description" content="Automating the Gaze — an AI X Visual Culture magazine." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="preload" as="image" href="pages/1-introduction.jpg" />
+</head>
+<body class="is-loading">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader__bar"><span></span></div>
+    <p class="loader__label">Automating the Gaze</p>
+  </div>
+
+  <header class="topbar">
+    <a href="#top" class="topbar__title">Automating <em>the</em> Gaze</a>
+    <span class="topbar__tag">AI × Visual Culture</span>
+  </header>
+
+  <nav class="sidenav" aria-label="Sections">
+    <a href="#page-1" data-target="page-1" aria-label="Introduction"><span>01</span></a>
+    <a href="#page-2" data-target="page-2" aria-label="Gaze & OP Images"><span>02</span></a>
+    <a href="#page-3" data-target="page-3" aria-label="Harm & Consent"><span>03</span></a>
+    <a href="#page-4" data-target="page-4" aria-label="Failure & Responsibility"><span>04</span></a>
+    <a href="#page-5" data-target="page-5" aria-label="Resources"><span>05</span></a>
+  </nav>
+
+  <main id="top" class="stack">
+    <section class="page" id="page-1" data-title="Introduction">
+      <figure class="page__art">
+        <img src="pages/1-introduction.jpg" width="1024" height="1198"
+             alt="Automating the Gaze — title page, portrait of a young woman beside dot-matrix lettering reading AUTOMATING THE GAZE." />
+      </figure>
+    </section>
+
+    <section class="page" id="page-2" data-title="Gaze & Operative Portraits">
+      <figure class="page__art">
+        <img src="pages/2-gaze-op-images.jpg" width="1024" height="8552" loading="lazy"
+             alt="Representation × Desire — operative portraits, the machine gaze, sections discussing how machine vision constructs images of women." />
+      </figure>
+    </section>
+
+    <section class="page" id="page-3" data-title="Harm & Consent">
+      <figure class="page__art">
+        <img src="pages/3-harm-consent.jpg" width="1024" height="4919" loading="lazy"
+             alt="Harm & Consent — analysis of how synthetic and operative imagery harms subjects and bypasses consent." />
+      </figure>
+    </section>
+
+    <section class="page" id="page-4" data-title="Failure & Responsibility">
+      <figure class="page__art">
+        <img src="pages/4-failure-responsibility.jpg" width="1024" height="6135" loading="lazy"
+             alt="Failure & Responsibility — the failures of automated vision and the question of who is accountable." />
+      </figure>
+    </section>
+
+    <section class="page" id="page-5" data-title="Resources">
+      <figure class="page__art">
+        <img src="pages/5-resources.jpg" width="1024" height="1344" loading="lazy"
+             alt="Resources — further reading, references, and acknowledgements." />
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Automating the Gaze — AI × Visual Culture.<br />
+       Originally published on Readymag.
+       <a href="https://readymag.website/u3528502321/6188073/" target="_blank" rel="noopener">Open original</a>.</p>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

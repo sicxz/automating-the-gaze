@@ -1,0 +1,14 @@
+{
+  "name": "automating-the-gaze",
+  "private": true,
+  "description": "Static, mobile-friendly mirror of the Automating the Gaze Readymag site. Build pipeline for re-capturing pages.",
+  "scripts": {
+    "capture": "node tools/capture.js",
+    "stitch": "python3 tools/stitch.py",
+    "build": "npm run capture && npm run stitch",
+    "serve": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
